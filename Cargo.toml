@@ -1,0 +1,8 @@
+[package]
+name = "base58-codec-rust"
+version = "0.1.0"
+edition = "2021"
+description = "Zero-dependency Base58 (Bitcoin alphabet) encoder/decoder with CLI"
+license = "MIT"
+
+[dependencies]
